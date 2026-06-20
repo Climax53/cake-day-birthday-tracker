@@ -1,0 +1,205 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Cake Day — birthdays, remembered</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Caprasimo&family=DM+Sans:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500;1,600&family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,500;0,9..144,600;0,9..144,700;0,9..144,800;1,9..144,400;1,9..144,500;1,9..144,600&family=Instrument+Serif:ital@0;1&family=Plus+Jakarta+Sans:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500;1,600&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/styles.css">
+</head>
+
+<body data-font="fraunces-dm">
+
+<!-- Decorative confetti background -->
+<div class="confetti-bg" aria-hidden="true">
+  <svg width="100%" height="100%" viewBox="0 0 1400 900" preserveAspectRatio="xMidYMid slice">
+    <g opacity="0.55">
+      <rect x="60" y="120" width="14" height="5" rx="2" fill="#E8506E" transform="rotate(25 60 120)"></rect>
+      <rect x="220" y="60" width="14" height="5" rx="2" fill="#FFD866" transform="rotate(-40 220 60)"></rect>
+      <circle cx="340" cy="140" r="4" fill="#9BCFA4"></circle>
+      <rect x="520" y="40" width="10" height="4" rx="2" fill="#6FA8DC" transform="rotate(60 520 40)"></rect>
+      <circle cx="680" cy="90" r="3" fill="#E8506E"></circle>
+      <rect x="900" y="150" width="12" height="5" rx="2" fill="#FFB38A" transform="rotate(-20 900 150)"></rect>
+      <rect x="1080" y="70" width="14" height="5" rx="2" fill="#9BCFA4" transform="rotate(35 1080 70)"></rect>
+      <circle cx="1240" cy="120" r="4" fill="#FFD866"></circle>
+      <rect x="1320" y="240" width="12" height="4" rx="2" fill="#E8506E" transform="rotate(55 1320 240)"></rect>
+      <circle cx="40" cy="420" r="4" fill="#FFB38A"></circle>
+      <rect x="80" y="580" width="14" height="5" rx="2" fill="#6FA8DC" transform="rotate(-25 80 580)"></rect>
+      <rect x="1340" y="500" width="14" height="5" rx="2" fill="#FFD866" transform="rotate(18 1340 500)"></rect>
+      <circle cx="1300" cy="760" r="3" fill="#9BCFA4"></circle>
+      <rect x="60" y="820" width="12" height="4" rx="2" fill="#E8506E" transform="rotate(40 60 820)"></rect>
+    </g>
+  </svg>
+</div>
+
+<div class="app">
+
+  <!-- Top bar -->
+  <div class="topbar">
+    <div class="logo">
+      <div class="logo-mark"><span>🎂</span></div>
+      <div>cake<em style="font-style: italic; color: var(--strawberry);">day</em></div>
+    </div>
+    <div class="nav" id="nav">
+      <button class="active" data-view="dashboard">
+        <svg width="16" height="16" viewBox="0 0 16 16" fill="none"><rect x="2" y="2" width="5" height="5" rx="1" stroke="currentColor" stroke-width="1.5"></rect><rect x="9" y="2" width="5" height="5" rx="1" stroke="currentColor" stroke-width="1.5"></rect><rect x="2" y="9" width="5" height="5" rx="1" stroke="currentColor" stroke-width="1.5"></rect><rect x="9" y="9" width="5" height="5" rx="1" stroke="currentColor" stroke-width="1.5"></rect></svg>
+        Dashboard
+      </button>
+      <button data-view="timeline">
+        <svg width="16" height="16" viewBox="0 0 16 16" fill="none"><circle cx="4" cy="4" r="2" stroke="currentColor" stroke-width="1.5"></circle><circle cx="4" cy="12" r="2" stroke="currentColor" stroke-width="1.5"></circle><path d="M4 6v4M7 4h7M7 12h7" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"></path></svg>
+        Timeline
+      </button>
+      <button data-view="calendar">
+        <svg width="16" height="16" viewBox="0 0 16 16" fill="none"><rect x="2" y="3" width="12" height="11" rx="1.5" stroke="currentColor" stroke-width="1.5"></rect><path d="M2 6h12M5 1v3M11 1v3" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"></path></svg>
+        Calendar
+      </button>
+      <button data-view="grid">
+        <svg width="16" height="16" viewBox="0 0 16 16" fill="none"><circle cx="5" cy="5" r="2.5" stroke="currentColor" stroke-width="1.5"></circle><circle cx="11" cy="5" r="2.5" stroke="currentColor" stroke-width="1.5"></circle><path d="M2 14c0-1.66 1.34-3 3-3s3 1.34 3 3M8 14c0-1.66 1.34-3 3-3s3 1.34 3 3" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"></path></svg>
+        People
+      </button>
+    </div>
+    <div class="user-chip">
+      <div class="av">YO</div>
+      <div class="name">You</div>
+    </div>
+  </div>
+
+  <!-- DASHBOARD VIEW -->
+  <div class="view active" id="view-dashboard">
+
+    <!-- Hero + stats -->
+    <div class="hero-row">
+      <div class="hero" id="hero">
+        <!-- rendered by JS -->
+      </div>
+
+      <div style="display: flex; flex-direction: column; gap: 14px;" id="stats-wrap">
+        <!-- rendered by JS -->
+      </div>
+    </div>
+
+    <!-- Quick add -->
+    <div class="quickadd" id="quickadd">
+      <div class="icon-slot">＋</div>
+      <input type="text" placeholder="Add someone… (e.g. Mom)" id="qa-name">
+      <input type="text" class="date-input" placeholder="MM/DD" id="qa-date" maxlength="5" inputmode="numeric" pattern="\d{1,2}/\d{1,2}">
+      <button class="relation" id="qa-relation">Friend ▾</button>
+      <button class="btn btn-primary" style="margin-right: 4px;" onclick="quickAdd()">Add</button>
+    </div>
+
+    <!-- Columns -->
+    <div class="columns">
+      <div>
+        <div class="section-head">
+          <h2>This month <small id="month-label" style="font-family: var(--ui); font-weight: 500; font-size: 14px; color: var(--ink-faint); margin-left: 8px;"></small></h2>
+          <a onclick="switchView('grid')">See all →</a>
+        </div>
+
+        <div class="month-strip" id="month-strip">
+          <!-- rendered by JS -->
+        </div>
+
+        <div class="section-head">
+          <h2>Upcoming</h2>
+          <a onclick="switchView('timeline')">Next 90 days →</a>
+        </div>
+
+        <div class="upcoming-card" id="upcoming-list">
+          <!-- rendered by JS -->
+        </div>
+      </div>
+
+      <aside>
+        <div class="side-card milestone" id="milestone-card">
+          <!-- rendered by JS -->
+        </div>
+
+        <div class="side-card">
+          <h3>Gift drafts</h3>
+          <div id="gift-drafts">
+            <!-- rendered by JS -->
+          </div>
+        </div>
+
+        <div class="side-card">
+          <h3>The year ahead</h3>
+          <div id="year-sub" style="font: 500 13px/1.4 var(--ui); color: var(--ink-faint); margin-top: -4px;"></div>
+          <div class="month-bars" id="year-bars">
+            <!-- rendered by JS -->
+          </div>
+        </div>
+      </aside>
+    </div>
+  </div>
+
+  <!-- TIMELINE VIEW -->
+  <div class="view" id="view-timeline">
+    <div class="section-head" style="margin-bottom: 18px;">
+      <h2 style="font-size: 36px;">The year, in order</h2>
+      <span class="meta" id="timeline-meta"></span>
+    </div>
+    <div class="timeline" id="timeline"></div>
+  </div>
+
+  <!-- CALENDAR VIEW -->
+  <div class="view" id="view-calendar">
+    <div class="calendar">
+      <div class="cal-head">
+        <h2 id="cal-title">April 2026</h2>
+        <div class="nav-arrows">
+          <button onclick="calPrev()">‹</button>
+          <button onclick="calNext()">›</button>
+        </div>
+      </div>
+      <div class="cal-grid" id="cal-grid"></div>
+    </div>
+  </div>
+
+  <!-- PEOPLE GRID VIEW -->
+  <div class="view" id="view-grid">
+    <div class="section-head" style="margin-bottom: 18px;">
+      <h2 style="font-size: 36px;">Everyone</h2>
+      <span class="meta">Sorted by next birthday</span>
+    </div>
+    <div class="people-grid" id="people-grid"></div>
+  </div>
+
+</div>
+
+<!-- Person detail modal -->
+<div class="modal-scrim" id="modal-scrim" onclick="if(event.target===this) closePerson()">
+  <div class="person-detail" id="person-detail">
+    <!-- rendered by JS -->
+  </div>
+</div>
+
+<!-- Tweaks panel -->
+<div class="tweaks" id="tweaks">
+  <h4>Tweaks <button onclick="closeTweaks()" aria-label="Close">✕</button></h4>
+  <div class="group">
+    <label>Home view</label>
+    <div class="seg" id="tw-view">
+      <button data-view="dashboard" class="active">Dashboard</button>
+      <button data-view="timeline">Timeline</button>
+      <button data-view="calendar">Calendar</button>
+      <button data-view="grid">Grid</button>
+    </div>
+  </div>
+  <div class="group">
+    <label>Font pairing</label>
+    <select id="tw-font">
+      <option value="fraunces-dm">Fraunces + DM Sans (warm editorial)</option>
+      <option value="caprasimo-jakarta">Caprasimo + Jakarta (playful poster)</option>
+      <option value="instrument-space">Instrument + Space Grotesk (crisp modern)</option>
+    </select>
+  </div>
+  <div style="font: 500 11px/1.4 var(--ui); color: var(--ink-faint); margin-top: 12px;">
+    Press <b>T</b> to toggle this panel.
+  </div>
+</div>
+
+<script src="js/script.js"></script>
+</body>
+</html>

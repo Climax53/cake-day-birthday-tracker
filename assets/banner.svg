@@ -1,0 +1,32 @@
+<svg width="1280" height="320" viewBox="0 0 1280 320" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Cake Day — birthdays remembered, gifts sorted">
+  <title>Cake Day</title>
+  <desc>Birthdays remembered, gifts sorted, no stress.</desc>
+  <rect width="1280" height="320" fill="#2B1A12"/>
+  <rect x="0" y="312" width="1280" height="8" fill="#E8506E"/>
+  <text x="80" y="70" font-family="'Courier New', ui-monospace, monospace" font-size="22" letter-spacing="6" fill="#FFD866" font-weight="700">BIRTHDAY TRACKER</text>
+  <text x="78" y="158" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="80" font-weight="700" fill="#FFF6EA" letter-spacing="-1">Cake Day</text>
+  <text x="80" y="206" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="27" fill="#d9c4b0" font-weight="400">Birthdays remembered, gifts sorted.</text>
+  <g font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="17" font-weight="600">
+    <rect x="80" y="232" width="118" height="38" rx="19" fill="none" stroke="#E8506E" stroke-width="1.5"/>
+    <text x="139" y="257" fill="#E8506E" text-anchor="middle">No build</text>
+    <rect x="208" y="232" width="148" height="38" rx="19" fill="none" stroke="#E8506E" stroke-width="1.5"/>
+    <text x="282" y="257" fill="#E8506E" text-anchor="middle">100% local</text>
+    <rect x="366" y="232" width="86" height="38" rx="19" fill="none" stroke="#E8506E" stroke-width="1.5"/>
+    <text x="409" y="257" fill="#E8506E" text-anchor="middle">MIT</text>
+  </g>
+  <g transform="translate(1015,156)">
+    <ellipse cx="0" cy="66" rx="86" ry="9" fill="#FFF6EA" opacity="0.85"/>
+    <rect x="-58" y="-8" width="116" height="76" rx="6" fill="#E8506E"/>
+    <rect x="-66" y="-26" width="132" height="22" rx="6" fill="#E8506E"/>
+    <rect x="-58" y="-12" width="116" height="6" fill="#FFF6EA" opacity="0.8"/>
+    <circle cx="-30" cy="22" r="3" fill="#FFD866"/>
+    <circle cx="2" cy="34" r="3" fill="#FFF6EA"/>
+    <circle cx="30" cy="20" r="3" fill="#FFD866"/>
+    <rect x="-27" y="-50" width="6" height="26" rx="2" fill="#FFF6EA"/>
+    <rect x="-3" y="-56" width="6" height="32" rx="2" fill="#FFF6EA"/>
+    <rect x="21" y="-50" width="6" height="26" rx="2" fill="#FFF6EA"/>
+    <ellipse cx="-24" cy="-56" rx="4" ry="7" fill="#FFB03A"/>
+    <ellipse cx="0" cy="-62" rx="4" ry="7" fill="#FFB03A"/>
+    <ellipse cx="24" cy="-56" rx="4" ry="7" fill="#FFB03A"/>
+  </g>
+</svg>
